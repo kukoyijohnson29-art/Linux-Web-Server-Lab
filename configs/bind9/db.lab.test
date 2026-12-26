@@ -1,0 +1,17 @@
+$TTL 86400
+@   IN  SOA ns1.lab.test. admin.lab.test. (
+        2026122604
+        3600
+        1800
+        604800
+        86400
+)
+
+@       IN  NS      ns1.lab.test.
+
+ns1     IN  A       192.168.157.129
+web     IN  A       192.168.157.129
+company IN  A       192.168.157.129
+portal  IN CNAME    web.lab.test.
+mail    IN  A       192.168.157.129
+@       IN  MX      10 mail.lab.test.

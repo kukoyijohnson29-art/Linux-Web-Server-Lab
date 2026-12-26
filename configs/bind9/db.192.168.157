@@ -1,0 +1,14 @@
+$TTL 86400
+@   IN  SOA ns1.lab.test. admin.lab.test. (
+        2026122601
+        3600
+        1800
+        604800
+        86400
+)
+
+@       IN  NS      ns1.lab.test.
+
+129     IN  PTR     ns1.lab.test.
+129     IN  PTR     web.lab.test.
+129     IN  PTR     company.lab.test.
